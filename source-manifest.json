@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "title": "Jeremy Hansen et les facteurs humains de la mission Artemis II",
+  "date": "2026-11-29",
+  "files": [
+    {
+      "filename": "2026-11-29 SLM - Jeremy Hansen - Compte rendu scientifique analytique et documenté.docx",
+      "bytes": 46786,
+      "sha256": "153e0ee9fde79b7a33b5b5e9a0ee11869d1fb92f02564ebda4e405b73c46a6b3",
+      "library_version": "0"
+    },
+    {
+      "filename": "2026-11-29 SLM - Jeremy Hansen - Notes structurées.docx",
+      "bytes": 47492,
+      "sha256": "ff715ba24964f50738292831fbbd31b3d4d06cda87ec4435acd6c3feb885486f",
+      "library_version": "0"
+    },
+    {
+      "filename": "2026-11-29 SLM - Jeremy Hansen - Verbatim.txt",
+      "bytes": 45349,
+      "sha256": "b4074534c1f941cf2ee0245475c7c805d4e9be7b722003a7e5d4d8ecbe4f5d36",
+      "library_version": "0"
+    },
+    {
+      "filename": "2026-11-29-SLM-Jeremy-Hansen-Compte-rendu-scientifique.bib",
+      "bytes": 3809,
+      "sha256": "12f93ae41b2c973949c1f377dec48019ca19a76e4f45ab40b7bf38bb5d3b8af9",
+      "library_version": "0"
+    },
+    {
+      "filename": "2026-11-29-SLM-Jeremy-Hansen-Compte-rendu-scientifique.pdf",
+      "bytes": 94005,
+      "sha256": "0c9bdec2079441b33c2100c18c5c89049b4b37b4b6d4853cb334a8aeec15ff2e",
+      "library_version": "2"
+    },
+    {
+      "filename": "2026-11-29-SLM-Jeremy-Hansen-Compte-rendu-scientifique.tex",
+      "bytes": 23414,
+      "sha256": "4c516c86b497de02692de24b92e01346b68ff763c9f34a06641004295dfc8e7c",
+      "library_version": "2"
+    }
+  ],
+  "primary_archive": null
+}
